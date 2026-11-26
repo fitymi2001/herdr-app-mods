@@ -1,0 +1,3 @@
+# Herdr (gpui-shell) rewrites this type file on every run; a committed copy would only be stale.
+gpui-kit.d.ts
+.DS_Store

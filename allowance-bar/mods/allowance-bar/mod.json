@@ -1,0 +1,41 @@
+{
+  "place": "none",
+  "palette": [
+    {
+      "title": "Allowance Bar: Toggle Dropdown",
+      "command": "allowance-bar.toggle",
+      "group": "Allowance Bar",
+      "words": "usage quota token limits claude codex antigravity"
+    },
+    {
+      "title": "Allowance Bar: Usage Details Window",
+      "command": "allowance-bar.details",
+      "group": "Allowance Bar",
+      "words": "usage quota token details dashboard window"
+    },
+    {
+      "title": "Allowance Bar: Compact Window",
+      "command": "allowance-bar.compact",
+      "group": "Allowance Bar",
+      "words": "usage quota mini compact window"
+    },
+    {
+      "title": "Allowance Bar: Nano Capsule",
+      "command": "allowance-bar.nano",
+      "group": "Allowance Bar",
+      "words": "usage quota nano pill capsule"
+    },
+    {
+      "title": "Allowance Bar: Vertical Nano",
+      "command": "allowance-bar.nano_v",
+      "group": "Allowance Bar",
+      "words": "usage quota vertical nano sidebar"
+    },
+    {
+      "title": "Allowance Bar: Refresh Quotas",
+      "command": "allowance-bar.refresh",
+      "group": "Allowance Bar",
+      "words": "usage quota reload refresh"
+    }
+  ]
+}
